@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#102b37" />
+    <meta
+      name="description"
+      content="Visualizador do catálogo de ferramentas de perfilagem."
+    />
+    <title>Ferramentas de perfilagem | PDTGen</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <script type="module" src="./app.bundle.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="./" aria-label="PDTGen, início">
+        <span class="brand-mark" aria-hidden="true">P</span>
+        <span>PDTGen</span>
+      </a>
+      <button id="export-pdt" class="export-button" type="button" disabled>
+        Exportar PDT
+      </button>
+    </header>
+
+    <main class="page-shell">
+      <section class="catalog" aria-label="Catálogo de ferramentas">
+        <div
+          id="tool-filters"
+          class="tool-filters"
+          role="group"
+          aria-label="Filter curves by category and tool"
+        ></div>
+        <fieldset class="descriptor-panel">
+          <legend>Descriptors</legend>
+          <label class="descriptor-field" for="descriptor-depth">
+            <span>Depth</span>
+            <input id="descriptor-depth" type="text" readonly />
+          </label>
+          <label class="descriptor-field" for="descriptor-time">
+            <span>Time</span>
+            <input id="descriptor-time" type="text" readonly />
+          </label>
+        </fieldset>
+        <p
+          id="status-message"
+          class="status-message"
+          role="status"
+          aria-live="polite"
+        ></p>
+        <div id="catalog-content" class="catalog-content"></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>PDTGen® - All Rights reserved - 2026</span>
+      <span>Vibecoded by Felipe Marinho</span>
+    </footer>
+  </body>
+</html>

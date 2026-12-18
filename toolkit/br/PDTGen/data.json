@@ -1,0 +1,1233 @@
+{
+  "DescRun": "MWD_DRILLING_RT",
+  "category": [
+    {
+      "name": "Gamma",
+      "tools": [
+        {
+          "name": "DGR",
+          "curves": [
+            {
+              "name": "Gamma Ray",
+              "mnemonic": "SGRC",
+              "record": "DGR",
+              "description": "Realtime",
+              "variable": "Gamma Ray",
+              "unit": "API"
+            },
+            {
+              "name": "Borehole Corrected Gamma Ray",
+              "mnemonic": "SGRCC",
+              "record": "DGR",
+              "description": "Realtime",
+              "variable": "Gamma Ray KclBH",
+              "unit": "API"
+            }
+          ]
+        },
+        {
+          "name": "AGR",
+          "curves": [
+            {
+              "name": "Gamma Ray",
+              "mnemonic": "AGRC",
+              "record": "AGR RT",
+              "description": "Realtime",
+              "variable": "AGR-T",
+              "unit": "API"
+            },
+            {
+              "name": "Borehole CorrectedGamma Ray",
+              "mnemonic": "AGRCC",
+              "record": "AGR RT",
+              "description": "Realtime",
+              "variable": "AGRC-T",
+              "unit": "API"
+            }
+          ]
+        },
+        {
+          "name": "Basestar",
+          "curves": [
+            {
+              "name": "Gamma Ray",
+              "mnemonic": "BACGC",
+              "record": "BGamma RT",
+              "description": "Realtime",
+              "variable": "Gamma Ray",
+              "unit": "API"
+            },
+            {
+              "name": "Borehole Corrected Gamma Ray",
+              "mnemonic": "BACGCC",
+              "record": "BGamma RT",
+              "description": "Realtime",
+              "variable": "Gamma Ray Cor",
+              "unit": "API"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AT BIT",
+      "tools": [
+        {
+          "name": "ICRUISE",
+          "curves": [
+            {
+              "name": "At Bit Gamma Ray",
+              "mnemonic": "ICGC",
+              "record": "RG GR RT",
+              "description": "Realtime",
+              "variable": "Gamma Ray Cor",
+              "unit": "api"
+            }
+          ]
+        },
+        {
+          "name": "AFR",
+          "curves": [
+            {
+              "name": "At Bit Resistivity",
+              "mnemonic": "ABR",
+              "record": "AFR ABR RT",
+              "description": "Realtime",
+              "variable": "At-Bit Res",
+              "unit": "ohm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "RESISTIVITY",
+      "tools": [
+        {
+          "name": "ADR",
+          "curves": [
+            {
+              "name": "16in ADR Average Phase Resistivity 2MHz",
+              "mnemonic": "RTH16P",
+              "record": "ADR Comp Avg RT",
+              "description": "Realtime",
+              "variable": "PRes2M16in",
+              "unit": "ohmm"
+            },
+            {
+              "name": "32in ADR Average Phase Resistivity 2MHz",
+              "mnemonic": "RTH32P",
+              "record": "ADR Comp Avg RT",
+              "description": "Realtime",
+              "variable": "PRes2M32in",
+              "unit": "ohmm"
+            },
+            {
+              "name": "48in ADR Average Phase Resistivity 2MHz",
+              "mnemonic": "RTH48P",
+              "record": "ADR Comp Avg RT",
+              "description": "Realtime",
+              "variable": "PRes2M48in",
+              "unit": "ohmm"
+            },
+            {
+              "name": "48in ADR Average Phase Resistivity 125kHz",
+              "mnemonic": "RTL48P",
+              "record": "ADR Comp Avg RT",
+              "description": "Realtime",
+              "variable": "PRes125K48in",
+              "unit": "ohmm"
+            },
+            {
+              "name": "16in ADR Average Phase Resistivity 500KHz",
+              "mnemonic": "RTM16P",
+              "record": "ADR Comp Avg RT",
+              "description": "Realtime",
+              "variable": "PRes500K16in",
+              "unit": "ohmm"
+            },
+            {
+              "name": "32in ADR Average Phase Resistivity 500KHz",
+              "mnemonic": "RTM32P",
+              "record": "ADR Comp Avg RT",
+              "description": "Realtime",
+              "variable": "PRes500K32in",
+              "unit": "ohmm"
+            },
+            {
+              "name": "48in ADR Average Phase Resistivity 500KHz",
+              "mnemonic": "RTM48P",
+              "record": "ADR Comp Avg RT",
+              "description": "Realtime",
+              "variable": "PRes500K48in",
+              "unit": "ohmm"
+            },
+            {
+              "name": "16in ADR Average Attenuation Resistivity 2MHz",
+              "mnemonic": "RTH16A",
+              "record": "ADR Comp Avg RT",
+              "description": "Realtime",
+              "variable": "ARes2M16in",
+              "unit": "ohmm"
+            },
+            {
+              "name": "32in ADR Average Attenuation Resistivity 2MHz",
+              "mnemonic": "RTH32A",
+              "record": "ADR Comp Avg RT",
+              "description": "Realtime",
+              "variable": "ARes2M32in",
+              "unit": "ohmm"
+            },
+            {
+              "name": "48in ADR Average Attenuation Resistivity 2MHz",
+              "mnemonic": "RTH48A",
+              "record": "ADR Comp Avg RT",
+              "description": "Realtime",
+              "variable": "ARes2M48in",
+              "unit": "ohmm"
+            },
+            {
+              "name": "48in ADR Average Attenuation Resistivity 125kHz",
+              "mnemonic": "RTL48A",
+              "record": "ADR Comp Avg RT",
+              "description": "Realtime",
+              "variable": "ARes125K48in",
+              "unit": "ohmm"
+            },
+            {
+              "name": "16in ADR Average Attenuation Resistivity 500KHz",
+              "mnemonic": "RTM16A",
+              "record": "ADR Comp Avg RT",
+              "description": "Realtime",
+              "variable": "ARes500K16in",
+              "unit": "ohmm"
+            },
+            {
+              "name": "32in ADR Average Attenuation Resistivity 500KHz",
+              "mnemonic": "RTM32A",
+              "record": "ADR Comp Avg RT",
+              "description": "Realtime",
+              "variable": "ARes500K32in",
+              "unit": "ohmm"
+            },
+            {
+              "name": "48in ADR Average Attenuation Resistivity 500KHz",
+              "mnemonic": "RTM48A",
+              "record": "ADR Comp Avg RT",
+              "description": "Realtime",
+              "variable": "ARes500K48in",
+              "unit": "ohmm"
+            }
+          ]
+        },
+        {
+          "name": "EWR-M5",
+          "curves": [
+            {
+              "name": "16in M5 Phase Resistivity 2MHz",
+              "mnemonic": "RH16P",
+              "record": "EWR-M5 Comp RT",
+              "description": "Realtime",
+              "variable": "RH16P",
+              "unit": "ohmm"
+            },
+            {
+              "name": "16in M5 Phase Resistivity 2MHz - BC",
+              "mnemonic": "RH16PC",
+              "record": "EWR-M5 BHCor RT",
+              "description": "Realtime",
+              "variable": "RH16PC",
+              "unit": "ohmm"
+            },
+            {
+              "name": "24in M5 Phase Resistivity 2MHz",
+              "mnemonic": "RH24P",
+              "record": "EWR-M5 Comp RT",
+              "description": "Realtime",
+              "variable": "RH24P",
+              "unit": "ohmm"
+            },
+            {
+              "name": "24in M5 Phase Resistivity 2MHz - BC",
+              "mnemonic": "RH24PC",
+              "record": "EWR-M5 BHCor RT",
+              "description": "Realtime",
+              "variable": "RH24PC",
+              "unit": "ohmm"
+            },
+            {
+              "name": "32in M5 Phase Resistivity 2MHz",
+              "mnemonic": "RH32P",
+              "record": "EWR-M5 Comp RT",
+              "description": "Realtime",
+              "variable": "RH32P",
+              "unit": "ohmm"
+            },
+            {
+              "name": "32in M5 Phase Resistivity 2MHz - BC",
+              "mnemonic": "RH32PC",
+              "record": "EWR-M5 BHCor RT",
+              "description": "Realtime",
+              "variable": "RH32PC",
+              "unit": "ohmm"
+            },
+            {
+              "name": "40in M5 Phase Resistivity 2MHz",
+              "mnemonic": "RH40P",
+              "record": "EWR-M5 Comp RT",
+              "description": "Realtime",
+              "variable": "RH40P",
+              "unit": "ohmm"
+            },
+            {
+              "name": "40in M5 Phase Resistivity 2MHz - BC",
+              "mnemonic": "RH40PC",
+              "record": "EWR-M5 BHCor RT",
+              "description": "Realtime",
+              "variable": "RH40PC",
+              "unit": "ohmm"
+            },
+            {
+              "name": "48in M5 Phase Resistivity 2MHz",
+              "mnemonic": "RH48P",
+              "record": "EWR-M5 Comp RT",
+              "description": "Realtime",
+              "variable": "RH48P",
+              "unit": "ohmm"
+            },
+            {
+              "name": "48in M5 Phase Resistivity 2MHz - BC",
+              "mnemonic": "RH48PC",
+              "record": "EWR-M5 BHCor RT",
+              "description": "Realtime",
+              "variable": "RH48PC",
+              "unit": "ohmm"
+            },
+            {
+              "name": "16in M5 Phase Resistivity 250kHz",
+              "mnemonic": "RL16P",
+              "record": "EWR-M5 Comp RT",
+              "description": "Realtime",
+              "variable": "RL16P",
+              "unit": "ohmm"
+            },
+            {
+              "name": "16in M5 Phase Resistivity 250kHz - BC",
+              "mnemonic": "RL16PC",
+              "record": "EWR-M5 BHCor RT",
+              "description": "Realtime",
+              "variable": "RL16PC",
+              "unit": "ohmm"
+            },
+            {
+              "name": "24in M5 Phase Resistivity 250kHz",
+              "mnemonic": "RL24P",
+              "record": "EWR-M5 Comp RT",
+              "description": "Realtime",
+              "variable": "RL24P",
+              "unit": "ohmm"
+            },
+            {
+              "name": "24in M5 Phase Resistivity 250kHz - BC",
+              "mnemonic": "RL24PC",
+              "record": "EWR-M5 BHCor RT",
+              "description": "Realtime",
+              "variable": "RL24PC",
+              "unit": "ohmm"
+            },
+            {
+              "name": "32in M5 Phase Resistivity 250kHz",
+              "mnemonic": "RL32P",
+              "record": "EWR-M5 Comp RT",
+              "description": "Realtime",
+              "variable": "RL32P",
+              "unit": "ohmm"
+            },
+            {
+              "name": "32in M5 Phase Resistivity 250kHz - BC",
+              "mnemonic": "RL32PC",
+              "record": "EWR-M5 BHCor RT",
+              "description": "Realtime",
+              "variable": "RL32PC",
+              "unit": "ohmm"
+            },
+            {
+              "name": "40in M5 Phase Resistivity 250kHz",
+              "mnemonic": "RL40P",
+              "record": "EWR-M5 Comp RT",
+              "description": "Realtime",
+              "variable": "RL40P",
+              "unit": "ohmm"
+            },
+            {
+              "name": "40in M5 Phase Resistivity 250kHz - BC",
+              "mnemonic": "RL40PC",
+              "record": "EWR-M5 BHCor RT",
+              "description": "Realtime",
+              "variable": "RL40PC",
+              "unit": "ohmm"
+            },
+            {
+              "name": "48in M5 Phase Resistivity 250kHz",
+              "mnemonic": "RL48P",
+              "record": "EWR-M5 Comp RT",
+              "description": "Realtime",
+              "variable": "RL48P",
+              "unit": "ohmm"
+            },
+            {
+              "name": "48in M5 Phase Resistivity 250kHz - BC",
+              "mnemonic": "RL48PC",
+              "record": "EWR-M5 BHCor RT",
+              "description": "Realtime",
+              "variable": "RL48PC",
+              "unit": "ohmm"
+            },
+            {
+              "name": "16in M5 Phase Resistivity 500kHz",
+              "mnemonic": "RM16P",
+              "record": "EWR-M5 Comp RT",
+              "description": "Realtime",
+              "variable": "RM16P",
+              "unit": "ohmm"
+            },
+            {
+              "name": "16in M5 Phase Resistivity 500kHz - BC",
+              "mnemonic": "RM16PC",
+              "record": "EWR-M5 BHCor RT",
+              "description": "Realtime",
+              "variable": "RM16PC",
+              "unit": "ohmm"
+            },
+            {
+              "name": "24in M5 Phase Resistivity 500kHz",
+              "mnemonic": "RM24P",
+              "record": "EWR-M5 Comp RT",
+              "description": "Realtime",
+              "variable": "RM24P",
+              "unit": "ohmm"
+            },
+            {
+              "name": "24in M5 Phase Resistivity 500kHz - BC",
+              "mnemonic": "RM24PC",
+              "record": "EWR-M5 BHCor RT",
+              "description": "Realtime",
+              "variable": "RM24PC",
+              "unit": "ohmm"
+            },
+            {
+              "name": "32in M5 Phase Resistivity 500kHz",
+              "mnemonic": "RM32P",
+              "record": "EWR-M5 Comp RT",
+              "description": "Realtime",
+              "variable": "RM32P",
+              "unit": "ohmm"
+            },
+            {
+              "name": "32in M5 Phase Resistivity 500kHz - BC",
+              "mnemonic": "RM32PC",
+              "record": "EWR-M5 BHCor RT",
+              "description": "Realtime",
+              "variable": "RM32PC",
+              "unit": "ohmm"
+            },
+            {
+              "name": "40in M5 Phase Resistivity 500kHz",
+              "mnemonic": "RM40P",
+              "record": "EWR-M5 Comp RT",
+              "description": "Realtime",
+              "variable": "RM40P",
+              "unit": "ohmm"
+            },
+            {
+              "name": "40in M5 Phase Resistivity 500kHz - BC",
+              "mnemonic": "RM40PC",
+              "record": "EWR-M5 BHCor RT",
+              "description": "Realtime",
+              "variable": "RM40PC",
+              "unit": "ohmm"
+            },
+            {
+              "name": "48in M5 Phase Resistivity 500kHz",
+              "mnemonic": "RM48P",
+              "record": "EWR-M5 Comp RT",
+              "description": "Realtime",
+              "variable": "RM48P",
+              "unit": "ohmm"
+            },
+            {
+              "name": "48in M5 Phase Resistivity 500kHz - BC",
+              "mnemonic": "RM48PC",
+              "record": "EWR-M5 BHCor RT",
+              "description": "Realtime",
+              "variable": "RM48PC",
+              "unit": "ohmm"
+            },
+            {
+              "name": "16in M5 Attenuation Resistivity 2MHz",
+              "mnemonic": "RH16A",
+              "record": "EWR-M5 Comp RT",
+              "description": "Realtime",
+              "variable": "RH16A",
+              "unit": "ohmm"
+            },
+            {
+              "name": "16in M5 Attenuation Resistivity 2MHz - BC",
+              "mnemonic": "RH16AC",
+              "record": "EWR-M5 BHCor RT",
+              "description": "Realtime",
+              "variable": "RH16AC",
+              "unit": "ohmm"
+            },
+            {
+              "name": "24in M5 Attenuation Resistivity 2MHz",
+              "mnemonic": "RH24A",
+              "record": "EWR-M5 Comp RT",
+              "description": "Realtime",
+              "variable": "RH24A",
+              "unit": "ohmm"
+            },
+            {
+              "name": "24in M5 Attenuation Resistivity 2MHz - BC",
+              "mnemonic": "RH24AC",
+              "record": "EWR-M5 BHCor RT",
+              "description": "Realtime",
+              "variable": "RH24AC",
+              "unit": "ohmm"
+            },
+            {
+              "name": "32in M5 Attenuation Resistivity 2MHz",
+              "mnemonic": "RH32A",
+              "record": "EWR-M5 Comp RT",
+              "description": "Realtime",
+              "variable": "RH32A",
+              "unit": "ohmm"
+            },
+            {
+              "name": "32in M5 Attenuation Resistivity 2MHz - BC",
+              "mnemonic": "RH32AC",
+              "record": "EWR-M5 BHCor RT",
+              "description": "Realtime",
+              "variable": "RH32AC",
+              "unit": "ohmm"
+            },
+            {
+              "name": "40in M5 Attenuation Resistivity 2MHz",
+              "mnemonic": "RH40A",
+              "record": "EWR-M5 Comp RT",
+              "description": "Realtime",
+              "variable": "RH40A",
+              "unit": "ohmm"
+            },
+            {
+              "name": "40in M5 Attenuation Resistivity 2MHz - BC",
+              "mnemonic": "RH40AC",
+              "record": "EWR-M5 BHCor RT",
+              "description": "Realtime",
+              "variable": "RH40AC",
+              "unit": "ohmm"
+            },
+            {
+              "name": "48in M5 Attenuation Resistivity 2MHz",
+              "mnemonic": "RH48A",
+              "record": "EWR-M5 Comp RT",
+              "description": "Realtime",
+              "variable": "RH48A",
+              "unit": "ohmm"
+            },
+            {
+              "name": "48in M5 Attenuation Resistivity 2MHz - BC",
+              "mnemonic": "RH48AC",
+              "record": "EWR-M5 BHCor RT",
+              "description": "Realtime",
+              "variable": "RH48AC",
+              "unit": "ohmm"
+            },
+            {
+              "name": "16in M5 Attenuation Resistivity 250kHz",
+              "mnemonic": "RL16A",
+              "record": "EWR-M5 Comp RT",
+              "description": "Realtime",
+              "variable": "RL16A",
+              "unit": "ohmm"
+            },
+            {
+              "name": "16in M5 Attenuation Resistivity 250kHz - BC",
+              "mnemonic": "RL16AC",
+              "record": "EWR-M5 BHCor RT",
+              "description": "Realtime",
+              "variable": "RL16AC",
+              "unit": "ohmm"
+            },
+            {
+              "name": "24in M5 Attenuation Resistivity 250kHz",
+              "mnemonic": "RL24A",
+              "record": "EWR-M5 Comp RT",
+              "description": "Realtime",
+              "variable": "RL24A",
+              "unit": "ohmm"
+            },
+            {
+              "name": "24in M5 Attenuation Resistivity 250kHz - BC",
+              "mnemonic": "RL24AC",
+              "record": "EWR-M5 BHCor RT",
+              "description": "Realtime",
+              "variable": "RL24AC",
+              "unit": "ohmm"
+            },
+            {
+              "name": "32in M5 Attenuation Resistivity 250kHz",
+              "mnemonic": "RL32A",
+              "record": "EWR-M5 Comp RT",
+              "description": "Realtime",
+              "variable": "RL32A",
+              "unit": "ohmm"
+            },
+            {
+              "name": "32in M5 Attenuation Resistivity 250kHz - BC",
+              "mnemonic": "RL32AC",
+              "record": "EWR-M5 BHCor RT",
+              "description": "Realtime",
+              "variable": "RL32AC",
+              "unit": "ohmm"
+            },
+            {
+              "name": "40in M5 Attenuation Resistivity 250kHz",
+              "mnemonic": "RL40A",
+              "record": "EWR-M5 Comp RT",
+              "description": "Realtime",
+              "variable": "RL40A",
+              "unit": "ohmm"
+            },
+            {
+              "name": "40in M5 Attenuation Resistivity 250kHz - BC",
+              "mnemonic": "RL40AC",
+              "record": "EWR-M5 BHCor RT",
+              "description": "Realtime",
+              "variable": "RL40AC",
+              "unit": "ohmm"
+            },
+            {
+              "name": "48in M5 Attenuation Resistivity 250kHz",
+              "mnemonic": "RL48A",
+              "record": "EWR-M5 Comp RT",
+              "description": "Realtime",
+              "variable": "RL48A",
+              "unit": "ohmm"
+            },
+            {
+              "name": "48in M5 Attenuation Resistivity 250kHz - BC",
+              "mnemonic": "RL48AC",
+              "record": "EWR-M5 BHCor RT",
+              "description": "Realtime",
+              "variable": "RL48AC",
+              "unit": "ohmm"
+            },
+            {
+              "name": "16in M5 Attenuation Resistivity 500kHz",
+              "mnemonic": "RM16A",
+              "record": "EWR-M5 Comp RT",
+              "description": "Realtime",
+              "variable": "RM16A",
+              "unit": "ohmm"
+            },
+            {
+              "name": "16in M5 Attenuation Resistivity 500kHz - BC",
+              "mnemonic": "RM16AC",
+              "record": "EWR-M5 BHCor RT",
+              "description": "Realtime",
+              "variable": "RM16AC",
+              "unit": "ohmm"
+            },
+            {
+              "name": "24in M5 Attenuation Resistivity 500kHz",
+              "mnemonic": "RM24A",
+              "record": "EWR-M5 Comp RT",
+              "description": "Realtime",
+              "variable": "RM24A",
+              "unit": "ohmm"
+            },
+            {
+              "name": "24in M5 Attenuation Resistivity 500kHz - BC",
+              "mnemonic": "RM24AC",
+              "record": "EWR-M5 BHCor RT",
+              "description": "Realtime",
+              "variable": "RM24AC",
+              "unit": "ohmm"
+            },
+            {
+              "name": "32in M5 Attenuation Resistivity 500kHz",
+              "mnemonic": "RM32A",
+              "record": "EWR-M5 Comp RT",
+              "description": "Realtime",
+              "variable": "RM32A",
+              "unit": "ohmm"
+            },
+            {
+              "name": "32in M5 Attenuation Resistivity 500kHz - BC",
+              "mnemonic": "RM32AC",
+              "record": "EWR-M5 BHCor RT",
+              "description": "Realtime",
+              "variable": "RM32AC",
+              "unit": "ohmm"
+            },
+            {
+              "name": "40in M5 Attenuation Resistivity 500kHz",
+              "mnemonic": "RM40A",
+              "record": "EWR-M5 Comp RT",
+              "description": "Realtime",
+              "variable": "RM40A",
+              "unit": "ohmm"
+            },
+            {
+              "name": "40in M5 Attenuation Resistivity 500kHz - BC",
+              "mnemonic": "RM40AC",
+              "record": "EWR-M5 BHCor RT",
+              "description": "Realtime",
+              "variable": "RM40AC",
+              "unit": "ohmm"
+            },
+            {
+              "name": "48in M5 Attenuation Resistivity 500kHz",
+              "mnemonic": "RM48A",
+              "record": "EWR-M5 Comp RT",
+              "description": "Realtime",
+              "variable": "RM48A",
+              "unit": "ohmm"
+            },
+            {
+              "name": "48in M5 Attenuation Resistivity 500kHz - BC",
+              "mnemonic": "RM48AC",
+              "record": "EWR-M5 BHCor RT",
+              "description": "Realtime",
+              "variable": "RM48AC",
+              "unit": "ohmm"
+            }
+          ]
+        },
+        {
+          "name": "EWR-P4",
+          "curves": [
+            {
+              "name": "Extra Shallow Phase Resistivity 2MHz - BC",
+              "mnemonic": "R09PC",
+              "record": "EWR 09T",
+              "description": "Realtime",
+              "variable": "BC Xshl PS Res",
+              "unit": "ohmm"
+            },
+            {
+              "name": "Shallow Phase Resistivity 2MHz - BC",
+              "mnemonic": "R15PC",
+              "record": "EWR 15T",
+              "description": "Realtime",
+              "variable": "BC Shal PS Res",
+              "unit": "ohmm"
+            },
+            {
+              "name": "Medium Phase Resistivity 2MHz - BC",
+              "mnemonic": "R27PC",
+              "record": "EWR 27T",
+              "description": "Realtime",
+              "variable": "BC Med PS Res",
+              "unit": "ohmm"
+            },
+            {
+              "name": "Deep Phase Resistivity 1MHZ / 500KHz - BC",
+              "mnemonic": "R39PC",
+              "record": "EWR 39T",
+              "description": "Realtime",
+              "variable": "BC Deep PS Res",
+              "unit": "ohmm"
+            },
+            {
+              "name": "Extra Shallow Phase Resistivity 2MHz",
+              "mnemonic": "R09P",
+              "record": "EWR 09T",
+              "description": "Realtime",
+              "variable": "EWR Phase Res",
+              "unit": "ohmm"
+            },
+            {
+              "name": "Shallow Phase Resistivity 2MHz",
+              "mnemonic": "R15P",
+              "record": "EWR 15T",
+              "description": "Realtime",
+              "variable": "EWR Phase Res",
+              "unit": "ohmm"
+            },
+            {
+              "name": "Medium Phase Resistivity 2MHz",
+              "mnemonic": "R27P",
+              "record": "EWR 27T",
+              "description": "Realtime",
+              "variable": "EWR Phase Res",
+              "unit": "ohmm"
+            },
+            {
+              "name": "Deep Phase Resistivity 1MHZ / 500KHz",
+              "mnemonic": "R39P",
+              "record": "EWR 39T",
+              "description": "Realtime",
+              "variable": "EWR Phase Res",
+              "unit": "ohmm"
+            },
+            {
+              "name": "Extra Shallow Attenuation Resistivity 2MHz - BC",
+              "mnemonic": "R09AC",
+              "record": "EWR 09T",
+              "description": "Realtime",
+              "variable": "BC Xshl Att Res",
+              "unit": "ohmm"
+            },
+            {
+              "name": "Shallow Attenuation Resistivity 2MHz - BC",
+              "mnemonic": "R15AC",
+              "record": "EWR 15T",
+              "description": "Realtime",
+              "variable": "BC Shal Att Res",
+              "unit": "ohmm"
+            },
+            {
+              "name": "Medium Attenuation Resistivity 2MHz - BC",
+              "mnemonic": "R27AC",
+              "record": "EWR 27T",
+              "description": "Realtime",
+              "variable": "BC Med Att Res",
+              "unit": "ohmm"
+            },
+            {
+              "name": "Deep Attenuation Resistivity 1MHZ / 500KHz - BC",
+              "mnemonic": "R39AC",
+              "record": "EWR 39T",
+              "description": "Realtime",
+              "variable": "BC Deep Att Res",
+              "unit": "ohmm"
+            },
+            {
+              "name": "Extra Shallow Attenuation Resistivity 2MHz",
+              "mnemonic": "R09A",
+              "record": "EWR 09T",
+              "description": "Realtime",
+              "variable": "EWR Atten Res",
+              "unit": "ohmm"
+            },
+            {
+              "name": "Shallow Attenuation Resistivity 2MHz",
+              "mnemonic": "R15A",
+              "record": "EWR 15T",
+              "description": "Realtime",
+              "variable": "EWR Atten Res",
+              "unit": "ohmm"
+            },
+            {
+              "name": "Medium Attenuation Resistivity 2MHz",
+              "mnemonic": "R27A",
+              "record": "EWR 27T",
+              "description": "Realtime",
+              "variable": "EWR Atten Res",
+              "unit": "ohmm"
+            },
+            {
+              "name": "Deep Attenuation Resistivity 1MHZ / 500KHz",
+              "mnemonic": "R39A",
+              "record": "EWR 39T",
+              "description": "Realtime",
+              "variable": "EWR Atten Res",
+              "unit": "ohmm"
+            }
+          ]
+        },
+        {
+          "name": "EWR-P4D",
+          "curves": [
+            {
+              "name": "18in Phase Resistivity 2MHz - BC",
+              "mnemonic": "R18PC",
+              "record": "EWR 18T",
+              "description": "Realtime",
+              "variable": "BC 18in PS Res",
+              "unit": "ohmm"
+            },
+            {
+              "name": "24in Phase Resistivity 2MHz - BC",
+              "mnemonic": "R24PC",
+              "record": "EWR 24T",
+              "description": "Realtime",
+              "variable": "BC 24in PS Res",
+              "unit": "ohmm"
+            },
+            {
+              "name": "30in Phase Resistivity 2MHz - BC",
+              "mnemonic": "R30PC",
+              "record": "EWR 30T",
+              "description": "Realtime",
+              "variable": "BC 30in PS Res",
+              "unit": "ohmm"
+            },
+            {
+              "name": "42in Phase Resistivity 1MHz - BC",
+              "mnemonic": "R42PC",
+              "record": "EWR 42T",
+              "description": "Realtime",
+              "variable": "BC 42in PS Res",
+              "unit": "ohmm"
+            },
+            {
+              "name": "18in Phase Resistivity 2MHz",
+              "mnemonic": "R18P",
+              "record": "EWR 18T",
+              "description": "Realtime",
+              "variable": "EWR Phase Res",
+              "unit": "ohmm"
+            },
+            {
+              "name": "24in Phase Resistivity 2MHz",
+              "mnemonic": "R24P",
+              "record": "EWR 24T",
+              "description": "Realtime",
+              "variable": "EWR Phase Res",
+              "unit": "ohmm"
+            },
+            {
+              "name": "30in Phase Resistivity 2MHz",
+              "mnemonic": "R30P",
+              "record": "EWR 30T",
+              "description": "Realtime",
+              "variable": "EWR Phase Res",
+              "unit": "ohmm"
+            },
+            {
+              "name": "42in Phase Resistivity 1MHz",
+              "mnemonic": "R42P",
+              "record": "EWR 42T",
+              "description": "Realtime",
+              "variable": "EWR Phase Res",
+              "unit": "ohmm"
+            },
+            {
+              "name": "18in Attenuation Resistivity 2MHz - BC",
+              "mnemonic": "R18AC",
+              "record": "EWR 18T",
+              "description": "Realtime",
+              "variable": "BC 18in Att Res",
+              "unit": "ohmm"
+            },
+            {
+              "name": "24in Attenuation Resistivity 2MHz - BC",
+              "mnemonic": "R24AC",
+              "record": "EWR 24T",
+              "description": "Realtime",
+              "variable": "BC 24in Att Res",
+              "unit": "ohmm"
+            },
+            {
+              "name": "30in Attenuation Resistivity 2MHz - BC",
+              "mnemonic": "R30AC",
+              "record": "EWR 30T",
+              "description": "Realtime",
+              "variable": "BC 30in Att Res",
+              "unit": "ohmm"
+            },
+            {
+              "name": "42in Attenuation Resistivity 1MHz - BC",
+              "mnemonic": "R42AC",
+              "record": "EWR 42T",
+              "description": "Realtime",
+              "variable": "BC 42in Att Res",
+              "unit": "ohmm"
+            },
+            {
+              "name": "18in Attenuation Resistivity 2MHz",
+              "mnemonic": "R18A",
+              "record": "EWR 18T",
+              "description": "Realtime",
+              "variable": "EWR Atten Res",
+              "unit": "ohmm"
+            },
+            {
+              "name": "24in Attenuation Resistivity 2MHz",
+              "mnemonic": "R24A",
+              "record": "EWR 24T",
+              "description": "Realtime",
+              "variable": "EWR Atten Res",
+              "unit": "ohmm"
+            },
+            {
+              "name": "30in Attenuation Resistivity 2MHz",
+              "mnemonic": "R30A",
+              "record": "EWR 30T",
+              "description": "Realtime",
+              "variable": "EWR Atten Res",
+              "unit": "ohmm"
+            },
+            {
+              "name": "42in Attenuation Resistivity 1MHz",
+              "mnemonic": "R42A",
+              "record": "EWR 42T",
+              "description": "Realtime",
+              "variable": "EWR Atten Res",
+              "unit": "ohmm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SONIC",
+      "tools": [
+        {
+          "name": "BAT",
+          "curves": [
+            {
+              "name": "Compressional Slowness",
+              "mnemonic": "DTC",
+              "record": "BAT Sonic RT",
+              "description": "Realtime",
+              "variable": "Comp Slowness",
+              "unit": "us/ft"
+            },
+            {
+              "name": "Shear Processed",
+              "mnemonic": "DTS",
+              "record": "BAT Sonic RT",
+              "description": "Realtime",
+              "variable": "Shear Slowness",
+              "unit": "us/ft"
+            }
+          ]
+        },
+        {
+          "name": "XBAT",
+          "curves": [
+            {
+              "name": "XBAT Compressional Slowness",
+              "mnemonic": "XDTC",
+              "record": "XBAT RT",
+              "description": "Realtime",
+              "variable": "DTC1",
+              "unit": "us/ft"
+            },
+            {
+              "name": "XBAT Shear Slowness",
+              "mnemonic": "XDTS",
+              "record": "XBAT RT",
+              "description": "Realtime",
+              "variable": "DTS1",
+              "unit": "us/ft"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "RESONANCE",
+      "tools": [
+        {
+          "name": "MRIL",
+          "curves": [
+            {
+              "name": "T1 Total Porosity",
+              "mnemonic": "MSIGT1",
+              "record": "MRIL-WD PorosT1",
+              "description": "Realtime",
+              "variable": "RL Tot Porosity",
+              "unit": "pu"
+            },
+            {
+              "name": "T1 Effective Porosity",
+              "mnemonic": "MPHIT1",
+              "record": "MRIL-WD PorosT1",
+              "description": "Realtime",
+              "variable": "RL Eff Porosity",
+              "unit": "pu"
+            },
+            {
+              "name": "T1 Free Fluid Porosity",
+              "mnemonic": "MFFIT1",
+              "record": "MRIL-WD PorosT1",
+              "description": "Realtime",
+              "variable": "RL Free Fl Por",
+              "unit": "pu"
+            },
+            {
+              "name": "T1 Permeability",
+              "mnemonic": "MPERMT1",
+              "record": "MRIL-WD PorosT1",
+              "description": "Realtime",
+              "variable": "RL Permeability",
+              "unit": "mD"
+            },
+            {
+              "name": "T1 Distribuition",
+              "mnemonic": "T1DIST",
+              "record": "MRIL-WD Spectra",
+              "description": "Realtime",
+              "variable": "T1 Sm Spectra",
+              "unit": "milli-seconds"
+            },
+            {
+              "name": "T1 Log Mean",
+              "mnemonic": "T1LM",
+              "record": "MRIL-WD Spectra",
+              "description": "Realtime",
+              "variable": "MLOGMT1",
+              "unit": "milli-seconds"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DENSITY",
+      "tools": [
+        {
+          "name": "ALD",
+          "curves": [
+            {
+              "name": "Bulk Density",
+              "mnemonic": "SDLC",
+              "record": "ALD Conv RT",
+              "description": "Realtime",
+              "variable": "ABD",
+              "unit": "g/cm³"
+            },
+            {
+              "name": "Photoelectric Factor",
+              "mnemonic": "SPLC",
+              "record": "ALD Conv RT",
+              "description": "Realtime",
+              "variable": "APE",
+              "unit": "b/e"
+            },
+            {
+              "name": "Bulk Density Correction",
+              "mnemonic": "SRLC",
+              "record": "ALD Conv RT",
+              "description": "Realtime",
+              "variable": "ADR",
+              "unit": "g/cm³"
+            },
+            {
+              "name": "ALD Bottom Quadrant Density",
+              "mnemonic": "HDBQ",
+              "record": "ALD Azi HS RT",
+              "description": "Realtime",
+              "variable": "HDBQ",
+              "unit": "g/cm³"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "POROSITY",
+      "tools": [
+        {
+          "name": "CTN",
+          "curves": [
+            {
+              "name": "Thermal Neutron Porosity",
+              "mnemonic": "TNP0",
+              "record": "CTN Porosity RT",
+              "description": "Realtime",
+              "variable": "Por Step 0",
+              "unit": "pu"
+            },
+            {
+              "name": "Hole Size Corrected Neutron Porosity",
+              "mnemonic": "TNP1",
+              "record": "CTN Porosity RT",
+              "description": "Realtime",
+              "variable": "Por Step 1",
+              "unit": "pu"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CALIPER",
+      "tools": [
+        {
+          "name": "BaseStar",
+          "curves": [
+            {
+              "name": "BST Avg Hole Diam Corr RT",
+              "mnemonic": "BCHDC",
+              "record": "BCal Shape RT",
+              "description": "Realtime",
+              "variable": "AvgHoleSizeCorr",
+              "unit": "in"
+            }
+          ]
+        },
+        {
+          "name": "XBAT",
+          "curves": [
+            {
+              "name": "XCAL Eqv Hole Diam Cor RT",
+              "mnemonic": "XACAL",
+              "record": "XCAL Azi Mag RT",
+              "description": "Realtime",
+              "variable": "Equiv Dia Cor",
+              "unit": "in"
+            }
+          ]
+        },
+        {
+          "name": "Pinger",
+          "curves": [
+            {
+              "name": "Average Hole Diameter",
+              "mnemonic": "PCAL",
+              "record": "ALD Conv RT",
+              "description": "Realtime",
+              "variable": "Conv Acou Calip",
+              "unit": "in"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "IMAGES",
+      "tools": [
+        {
+          "name": "BaseStar",
+          "curves": [
+            {
+              "name": "BST Acoustic Image",
+              "mnemonic": "BCAM",
+              "record": "BCal Amp Mag RT",
+              "description": "Realtime",
+              "variable": "ImpedImg",
+              "unit": ""
+            }
+          ]
+        },
+        {
+          "name": "ALD",
+          "curves": [
+            {
+              "name": "ALD Density HS Image",
+              "mnemonic": "ALDSI",
+              "record": "ALD Azi HS RT",
+              "description": "Realtime",
+              "variable": "Azi Density",
+              "unit": "g/cm³"
+            },
+            {
+              "name": "ALD Density Mag Image",
+              "mnemonic": "ALDSI",
+              "record": "ALD Azi Mag RT",
+              "description": "Realtime",
+              "variable": "Azi Density",
+              "unit": "g/cm³"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
