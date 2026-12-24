@@ -33,9 +33,11 @@ document.addEventListener("DOMContentLoaded", function () {
   });
 
   const lastInfo = document.getElementById("lastinfo");
-  lastInfo.textContent =
-    "Halliburton Links (Não oficial) - Útilima atualização: " +
-    prettyDate(document.lastModified);
+  lastInfo.htmlContent =
+    "<span>Halliburton Links (Não oficial) - Útilima atualização: " +
+    prettyDate(document.lastModified) +
+    "</span>" +
+    '<a href="https://hall-socket-server.vercel.app/" target="_blank">💬 Rádio Peão</a>';
 
   var clickcount = 0;
   lastInfo.addEventListener("click", () => {

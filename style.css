@@ -113,6 +113,19 @@ main {
   text-transform: uppercase;
 }
 
+#lastinfo span {
+  width: 100%;
+  text-align: center;
+}
+
+#lastinfo a {
+  width: 100px;
+  text-decoration: none;
+  text-transform: uppercase;
+  cursor: pointer;
+  color: white;
+}
+
 #lastcommits {
   display: flex;
   min-height: 20px;
@@ -305,7 +318,6 @@ main {
   height: 100%;
   width: 100%;
 }
-
 
 @media screen and (max-width: 900px) {
   .item {
